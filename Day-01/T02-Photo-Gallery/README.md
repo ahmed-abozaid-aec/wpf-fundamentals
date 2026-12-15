@@ -27,7 +27,7 @@ Individual ITI WPF course task · Day 01, task 02.
 
 ## Scope and Limitations
 
-- One picture ships inside the app (`Images/`, built in as a resource since 15 Dec 2026); the other eleven load from picsum.photos, so they need internet.
+- All twelve pictures are built into the app as resources (`Images/`, 15 Dec 2026), so it works offline. Eleven of them came from picsum.photos.
 - It does not enumerate the supplied image folder or implement image selection, navigation or download.
 
 **Model or data impact:** Displays configured images; no image-management operations are implemented.

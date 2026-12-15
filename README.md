@@ -43,7 +43,7 @@ Individual ITI coursework by Ahmed Abozaid. This is a fundamentals collection, w
 
 ## Validation and Evidence
 
-Descriptions have been checked against the implementation. On 15 Dec 2026 all twelve were built with .NET 10 (0 warnings, 0 errors) and used live in one walkthrough recording (3 min 24 s); each exercise page shows screenshots from that run. The individual pages state the important limitations.
+Descriptions have been checked against the implementation. On 15 Dec 2026 all twelve were built with .NET 10 (0 warnings, 0 errors) and used live in one walkthrough recording (3 min 23 s); each exercise page shows screenshots from that run. The individual pages state the important limitations.
 
 ---
 
