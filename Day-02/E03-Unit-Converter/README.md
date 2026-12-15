@@ -36,7 +36,9 @@ Individual ITI WPF course example · Day 02, example 03.
 
 ## Validation and Evidence
 
-This page describes the reviewed implementation. Visual evidence is planned: screenshots and, where interaction benefits from it, a short demonstration will be added after capture and review.
+Built with .NET 10 on 15 Dec 2026: 0 warnings, 0 errors. The app was run and used live for the course walkthrough video; the screenshots below come from that run (made-up input only).
+
+![100 Celsius = 212 Fahrenheit](evidence/screenshots/converter-100c.png)
 
 ---
 

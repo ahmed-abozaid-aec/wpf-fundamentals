@@ -27,14 +27,18 @@ Individual ITI WPF course task · Day 01, task 02.
 
 ## Scope and Limitations
 
-- The current layout uses one local image path and eleven external image URLs, so image availability depends on those locations.
+- One picture ships inside the app (`Images/`, built in as a resource since 15 Dec 2026); the other eleven load from picsum.photos, so they need internet.
 - It does not enumerate the supplied image folder or implement image selection, navigation or download.
 
 **Model or data impact:** Displays configured images; no image-management operations are implemented.
 
 ## Validation and Evidence
 
-This page describes the reviewed implementation. Visual evidence is planned: screenshots and, where interaction benefits from it, a short demonstration will be added after capture and review.
+Built with .NET 10 on 15 Dec 2026: 0 warnings, 0 errors. The app was run and used live for the course walkthrough video; the screenshots below come from that run (made-up input only).
+
+![Twelve photo tiles in three rows of four](evidence/screenshots/gallery.png)
+
+![The same tiles wrapped into three columns in a narrower window](evidence/screenshots/gallery-narrow.png)
 
 ---
 

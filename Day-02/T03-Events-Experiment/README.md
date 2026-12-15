@@ -12,12 +12,14 @@ Individual ITI WPF course task · Day 02, task 03.
 
 ## What It Does
 
-- Wires preview and bubbling mouse-event handlers.
-- Retains commented teaching examples for event messages and handled-state behaviour.
+- Wires preview (tunnelling) and bubbling mouse-event handlers on a Grid and its Button, plus the Button Click.
+- Writes one line per handler to an on-screen event log, so the order is visible (log added on 15 Dec 2026).
+- Keeps the commented `e.Handled = true` line as a teaching example.
 
 ## How It Works
 
-1. Inspect the connected parent/child control structure as a learning example for routed events.
+1. Click the button with the left or right mouse button, or click the Grid around it.
+2. Read the log: a left click ends in Button Click because the Button handles MouseDown itself; a right click bubbles from the Button up to the Grid.
 
 ## Technical Highlights
 
@@ -27,14 +29,15 @@ Individual ITI WPF course task · Day 02, task 03.
 
 ## Scope and Limitations
 
-- The current demonstration statements are commented out; the handlers have no active custom logging or action.
-- It is not an event-monitoring application or evidence of a recorded event sequence.
+- The log covers mouse-down and Click only; it is a learning tool, not a full event monitor.
 
-**Model or data impact:** Learning scaffold with no active custom event side effects.
+**Model or data impact:** None; the log is held in memory.
 
 ## Validation and Evidence
 
-This page describes the reviewed implementation. Visual evidence is planned: screenshots and, where interaction benefits from it, a short demonstration will be added after capture and review.
+Built with .NET 10 on 15 Dec 2026: 0 warnings, 0 errors. The app was run and used live for the course walkthrough video; the screenshots below come from that run (made-up input only).
+
+![Event log after a left click, a right click and a click on the Grid](evidence/screenshots/events-log.png)
 
 ---
 

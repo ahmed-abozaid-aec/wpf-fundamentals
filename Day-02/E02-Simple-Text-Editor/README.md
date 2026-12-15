@@ -37,7 +37,9 @@ Individual ITI WPF course example · Day 02, example 02.
 
 ## Validation and Evidence
 
-This page describes the reviewed implementation. Visual evidence is planned: screenshots and, where interaction benefits from it, a short demonstration will be added after capture and review.
+Built with .NET 10 on 15 Dec 2026: 0 warnings, 0 errors. The app was run and used live for the course walkthrough video; the screenshots below come from that run (made-up input only).
+
+![Two lines of notes; the status bar reads Chars: 124, Words: 24](evidence/screenshots/editor-typed.png)
 
 ---
 

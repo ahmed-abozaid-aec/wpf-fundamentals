@@ -37,7 +37,13 @@ Individual ITI WPF course task · Day 02, task 01.
 
 ## Validation and Evidence
 
-This page describes the reviewed implementation. Visual evidence is planned: screenshots and, where interaction benefits from it, a short demonstration will be added after capture and review.
+Built with .NET 10 on 15 Dec 2026: 0 warnings, 0 errors. The app was run and used live for the course walkthrough video; the screenshots below come from that run (made-up input only).
+
+![125 × pending above the display](evidence/screenshots/calculator-pending.png)
+
+![The result 1000](evidence/screenshots/calculator-1000.png)
+
+![Error after 9 ÷ 0](evidence/screenshots/calculator-error.png)
 
 ---
 
