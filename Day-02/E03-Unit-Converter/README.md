@@ -42,4 +42,4 @@ Built with .NET 10 on 15 Dec 2026: 0 warnings, 0 errors. The app was run and use
 
 ---
 
-[Ahmed Abozaid](https://github.com/ahmed20abozaid24-sudo) · Project documentation and visual evidence only. Source code is not included.
+[Ahmed Abozaid](https://github.com/ahmed-abozaid-aec) · Project documentation and visual evidence only. Source code is not included.

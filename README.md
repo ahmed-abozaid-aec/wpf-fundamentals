@@ -2,6 +2,10 @@
 
 **C# · WPF · XAML · Events · Styles and templates**
 
+**Demo video:** [all 12 apps run live (3:23)](https://youtu.be/ZcCeFdthwig) · **Case study:** [WPF exercises](https://ahmed-abozaid-aec.github.io/wpf-exercises/)
+
+![Four of the 12 apps running: the photo gallery, the calculator, the button library and the form that switches to a dark theme](evidence/screenshots/wpf-exercises-demo.gif)
+
 ## Overview
 
 Twelve examples and tasks from the three-day ITI WPF course, progressing from desktop layouts to event-driven interaction, reusable styling and dynamic resources.
@@ -47,4 +51,4 @@ Descriptions have been checked against the implementation. On 15 Dec 2026 all tw
 
 ---
 
-[Ahmed Abozaid](https://github.com/ahmed20abozaid24-sudo) · Source-free portfolio collection. Implementation files and source history are not included.
+[Ahmed Abozaid](https://github.com/ahmed-abozaid-aec) · Source-free portfolio collection. Implementation files and source history are not included.
