@@ -1,18 +1,21 @@
-# ITI WPF Fundamentals
+# WPF Exercises
 
-**C# · WPF · XAML · Events · Styles and templates**
+![C#](https://img.shields.io/badge/C%23-239120?style=flat-square)
+![.NET 10](https://img.shields.io/badge/.NET-10-512BD4?style=flat-square)
+![WPF / XAML](https://img.shields.io/badge/WPF-XAML-5C2D91?style=flat-square)
+![12 apps](https://img.shields.io/badge/apps-12-0a357f?style=flat-square)
 
-**Demo video:** [all 12 apps run live (3:23)](https://youtu.be/ZcCeFdthwig) · **Case study:** [WPF exercises](https://ahmed-abozaid-aec.github.io/wpf-exercises/)
+Twelve small WPF apps, from desktop layouts to events and form checks, then reusable styles, control templates and a light and dark theme.
+
+*Individual coursework. ITI BIM Automation Developer program, three-day WPF course. .NET 10.*
 
 ![Four of the 12 apps running: the photo gallery, the calculator, the button library and the form that switches to a dark theme](evidence/screenshots/wpf-exercises-demo.gif)
 
-## Overview
+**[▶ Watch the 3-minute walkthrough on YouTube](https://youtu.be/ZcCeFdthwig)**: all 12 apps running live.
 
-Twelve examples and tasks from the three-day ITI WPF course, progressing from desktop layouts to event-driven interaction, reusable styling and dynamic resources.
+**[Read the full case study](https://ahmed-abozaid-aec.github.io/wpf-exercises/)** on the portfolio website.
 
-The collection keeps small training exercises together. Each linked page explains the implemented behaviour and its boundaries, so layout prototypes and active application features remain easy to distinguish.
-
-## Exercise Index
+## Exercises
 
 ### Day 01 — Desktop layout composition
 
@@ -41,14 +44,16 @@ The collection keeps small training exercises together. Each linked page explain
 | [Task 02: Form Styles](Day-03/T02-Form-Styles/README.md) | Control templates, Reusable resources, Placeholder triggers |
 | [Task 03: Complete Theme Switcher](Day-03/T03-Complete-Theme-Switcher/README.md) | DynamicResource, Shared templates, Resource precedence |
 
-## Development Context
+## How it was checked
 
-Individual ITI coursework by Ahmed Abozaid. This is a fundamentals collection, with scope defined per exercise; it is not presented as a production platform or a standards-compliance suite.
+On 15 December 2026 all twelve were built with .NET 10 (0 warnings, 0 errors) and used live in the walkthrough video. Each exercise page shows screenshots from that run.
 
-## Validation and Evidence
+## Limits
 
-Descriptions have been checked against the implementation. On 15 Dec 2026 all twelve were built with .NET 10 (0 warnings, 0 errors) and used live in one [walkthrough video](https://youtu.be/ZcCeFdthwig) (3 min 23 s); each exercise page shows screenshots from that run. The individual pages state the important limitations.
+- Course exercises, one skill each: the logic is in code-behind, with no MVVM and no tests. The MVVM work is in [Building Inspection Tracker](https://github.com/ahmed-abozaid-aec/wpf-building-inspection-tracker) and [Contact Manager](https://github.com/ahmed-abozaid-aec/wpf-contact-manager).
+- The forms check the input and show a message; they do not save anything.
+- Each exercise page states its own limits.
 
 ---
 
-[Ahmed Abozaid](https://github.com/ahmed-abozaid-aec) · Source-free portfolio collection. Implementation files and source history are not included.
+[Ahmed Abozaid](https://github.com/ahmed-abozaid-aec) · BIM Developer · [Portfolio](https://ahmed-abozaid-aec.github.io/) · Project documentation only. Source code is not included.
