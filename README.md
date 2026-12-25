@@ -7,7 +7,7 @@
 
 Twelve small WPF apps, from desktop layouts to events and form checks, then reusable styles, control templates and a light and dark theme.
 
-*Individual coursework. ITI BIM Automation Developer program, three-day WPF course. .NET 10.*
+*Individual coursework. ITI BIM Automation Development Track, three-day WPF course. .NET 10.*
 
 ![Four of the 12 apps running: the photo gallery, the calculator, the button library and the form that switches to a dark theme](evidence/screenshots/wpf-exercises-demo.gif)
 
