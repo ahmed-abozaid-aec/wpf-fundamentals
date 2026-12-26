@@ -18,7 +18,7 @@ Individual ITI WPF course task · Day 03, task 02.
 
 ## How It Works
 
-1. Inspect the styled form and placeholder behaviour.
+1. Inspect the styled form and placeholder behavior.
 2. Complete the required fields to enable Submit.
 
 ## Technical Highlights

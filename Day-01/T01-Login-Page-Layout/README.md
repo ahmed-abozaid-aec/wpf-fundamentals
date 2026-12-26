@@ -13,7 +13,7 @@ Individual ITI WPF course task · Day 01, task 01.
 ## What It Does
 
 - Combines a username field, password field, Login button and footer.
-- Uses a centred form, Grid rows and a bordered container.
+- Uses a centered form, Grid rows and a bordered container.
 
 ## How It Works
 
@@ -27,7 +27,7 @@ Individual ITI WPF course task · Day 01, task 01.
 
 ## Scope and Limitations
 
-- The Login button has no authentication or navigation behaviour.
+- The Login button has no authentication or navigation behavior.
 - The username label is initial input text rather than a true placeholder.
 
 **Model or data impact:** Interface prototype; no account or stored record is created.

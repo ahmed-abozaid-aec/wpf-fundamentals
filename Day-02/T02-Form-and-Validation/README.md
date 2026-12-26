@@ -6,7 +6,7 @@
 
 ## Overview
 
-A WPF form task practising validation-driven interaction across several control types.
+A WPF form task practicing validation-driven interaction across several control types.
 
 Individual ITI WPF course task · Day 02, task 02.
 

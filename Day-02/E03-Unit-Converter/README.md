@@ -12,7 +12,7 @@ Individual ITI WPF course example · Day 02, example 03.
 
 ## What It Does
 
-- Supports metres, kilometres and centimetres; grams, kilograms and pounds; Celsius, Fahrenheit and Kelvin.
+- Supports meters, kilometers and centimeters; grams, kilograms and pounds; Celsius, Fahrenheit and Kelvin.
 - Updates available units when the conversion type changes.
 - Displays input-validation feedback and the calculated result.
 

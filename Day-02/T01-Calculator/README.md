@@ -31,7 +31,7 @@ Individual ITI WPF course task · Day 02, task 01.
 ## Scope and Limitations
 
 - Uses immediate two-operand calculations rather than a full expression parser.
-- Keyboard chaining differs from button chaining; division-by-zero and repeated-operation behaviour are limited to the exercise implementation.
+- Keyboard chaining differs from button chaining; division-by-zero and repeated-operation behavior are limited to the exercise implementation.
 
 **Model or data impact:** Performs in-memory arithmetic without a calculation-history store.
 
